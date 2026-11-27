@@ -1,0 +1,10 @@
+Debug/
+Release/
+.metadata/
+*.launch
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
